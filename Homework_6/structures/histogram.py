@@ -52,10 +52,6 @@ class Hist:
         return copy.deepcopy(self._data)
 
 if __name__ == "__main__":
-    hist = Hist.read('./data/csv_test.csv')
-    print(hist.get_data())
-
-if __name__ == "__main__":
     # Тест чтения
     try:
         hist = Hist.read('./data/csv_test.csv')
